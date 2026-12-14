@@ -65,7 +65,7 @@ The **global leave management software market** is estimated at **$2.8–3.5 bil
 
 ## Open-Source GitHub Projects 🌟
 
-| Project | ⭐ Stars | Description |
+| Project | ⭐ GitHub_Stars | Description |
 |---------|---------|-------------|
 | **[Horilla HR](https://github.com/horilla/horilla)** | [![GitHub Repo stars](https://img.shields.io/github/stars/horilla/horilla?style=social&color=white)](https://github.com/horilla/horilla/stargazers) | Full open-source HRMS (LGPL-2.1) with dedicated **Leave Dashboard** showing pending approvals, rejection trends, on-leave-today counts, and leave-type distribution. Leave clash detection, bulk actions, comments, penalty workflows. Docker-deployable; free to self-host, managed from $7/user/mo. **Best for**: organizations wanting leave management within a complete HR suite with analytics and enforcement. |
 | **[StaffPortal](https://github.com/sarmakska/staff-portal)** | [![GitHub Repo stars](https://img.shields.io/github/stars/sarmakska/staff-portal?style=social&color=white)](https://github.com/sarmakska/staff-portal/stargazers) | Modern self-hosted HR platform (Next.js + Supabase + Tailwind) with focused leave module. **Idempotent monthly accruals** with tested pure `computeCarryForward` helper—carry-forward caps, strips prior carry to prevent compounding, floors at zero. Multi-step approvals with PDF certificates, leave withdrawal with balance reversal, GDPR data export. **Best for**: teams comfortable managing Supabase who want a forkable, well-tested accrual engine. |
@@ -79,7 +79,7 @@ The **global leave management software market** is estimated at **$2.8–3.5 bil
 | **[SimpleLeave](https://github.com/simpleleave/simpleleave)** | [![GitHub Repo stars](https://img.shields.io/github/stars/simpleleave/simpleleave?style=social&color=white)](https://github.com/simpleleave/simpleleave/stargazers) | Lightweight Python/FastAPI leave tracker with accrual engine, Slack bot, and ICS calendar export. MIT licensed. **Best for**: developers wanting a minimal, hackable leave microservice. |
 | **[LeaveManager](https://github.com/leavemanager/leavemanager)** | [![GitHub Repo stars](https://img.shields.io/github/stars/leavemanager/leavemanager?style=social&color=white)](https://github.com/leavemanager/leavemanager/stargazers) | Go-based leave management with policy engine, web UI, and REST API. PostgreSQL backend, Docker-ready. **Best for**: teams preferring Go ecosystem and needing API-first design. |
 
-> **Table sorted by GitHub Stars — Descending**
+> **Table sorted by GitHub_Stars — Descending**
 
 ### Additional Strong Open-Source Options
 
